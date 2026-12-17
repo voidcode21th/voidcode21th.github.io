@@ -41,7 +41,7 @@
 <body>
   <main>
     <h1>Flappy Brain — Privacy Policy</h1>
-    <p class="meta">Effective Date: December 15, 2026 &middot; Developer: Void Code</p>
+    <p class="meta">Effective Date: December 17, 2026 &middot; Developer: Void Code</p>
 
     <h2>1. Overview &amp; Platform Editions</h2>
     <p>
@@ -77,10 +77,19 @@
       data, please review the <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener">Unity Game Player and App User Privacy Policy</a>.
     </p>
 
-    <h2>4. Age Suitability</h2>
+    <h2>4. Mixed Audience, Neutral Age Screen &amp; Children&rsquo;s Privacy (COPPA / Families Policy)</h2>
     <p>
-      The Android ad-supported edition of Flappy Brain is intended for teenagers and adults (ages 13+) and is not directed
-      to children under 13. We do not knowingly collect personal information directly from children.
+      The Android edition of <strong>Flappy Brain</strong> is designed for a mixed audience (ages 9 and older, including
+      children, families, teens, and adults). On first launch on Android, the app presents a <strong>Neutral Age Screen</strong>
+      before initializing any advertising SDK:
+    </p>
+    <ul>
+      <li><strong>Users under 13:</strong> We configure the Google Play Families Self-Certified <strong>Unity Ads SDK</strong> in strict non-behavioral / contextual mode (<code>user.nonbehavioral = true</code>, <code>privacy.useroveragelimit = false</code>). No personalized or behavioral advertising is served to users under 13, and Void Code does not collect personal information from children.</li>
+      <li><strong>Users 13 and older:</strong> Standard Unity Ads serving applies, and users may manage or reset their Advertising ID in Android system settings at any time.</li>
+    </ul>
+    <p>
+      The self-reported age entered on the Neutral Age Screen is stored strictly locally on the device and is never transmitted
+      to Void Code servers.
     </p>
 
     <h2>5. Support &amp; Contact</h2>
