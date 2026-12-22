@@ -80,12 +80,14 @@
     <h2>4. Mixed Audience, Neutral Age Screen &amp; Children&rsquo;s Privacy (COPPA / Families Policy)</h2>
     <p>
       The Android edition of <strong>Flappy Brain</strong> is designed for a mixed audience (ages 9 and older, including
-      children, families, teens, and adults). In Android version 1.2.3, players must enter a valid age before playing
+      children, families, teens, and adults). In Android versions 1.2.3 and 1.2.4, players must enter a valid age before playing
       if the device has no saved age. The game uses that age to decide whether to start Unity Ads.
     </p>
     <ul>
-      <li><strong>Under 13 or age unconfirmed</strong> &mdash; The game does not request or show ads.</li>
-      <li><strong>Ages 13 to 17</strong> &mdash; The game requests only contextual ads, and only when both the mobile network and SIM country codes indicate the United States. It checks these country codes on the device. If either is missing or they disagree, the game shows no ads. This check does not use GPS or a SIM serial number.</li>
+      <li><strong>Age unconfirmed</strong> &mdash; The game does not request or show ads.</li>
+      <li><strong>Version 1.2.4, under 18</strong> &mdash; The game requests only optional contextual rewarded ads from Unity Ads. Players under 18 receive no interstitial ads. It does not check your SIM or mobile network country. Skipping a rewarded ad gives no reward.</li>
+      <li><strong>Version 1.2.3, under 13</strong> &mdash; No ads are requested or shown.</li>
+      <li><strong>Version 1.2.3, ages 13 to 17</strong> &mdash; The game requests only contextual ads, and only when both the mobile network and SIM country codes indicate the United States. It checks these country codes on the device. If either is missing or they disagree, the game shows no ads. This check does not use GPS or a SIM serial number.</li>
       <li><strong>18 and older</strong> &mdash; Before starting Unity Ads, the game asks you to choose basic (contextual) or personalized ads. If you allow personalization, Unity may use your advertising ID, approximate location and activity across apps to select ads based on your interests. With either choice, Unity may process the data in section 3 to deliver and measure ads and prevent fraud.</li>
     </ul>
     <p>
